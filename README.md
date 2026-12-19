@@ -2,8 +2,8 @@
 
 # Python Practical Assignment
 
-**Name:** [Your Name]  
-**Roll No.:** [Your Roll Number]
+**Name:** Riddhi Deshmukh
+**Roll No.:** RU-25-11161
 
 ## Unit 1: Python Fundamentals, Strings & Tuples
 
